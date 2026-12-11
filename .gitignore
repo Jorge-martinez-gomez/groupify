@@ -1,0 +1,22 @@
+# Survey data: real answers of classmates, never commit
+data/*
+!data/.gitkeep
+
+# Outputs and builds
+out/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/settings.local.json
